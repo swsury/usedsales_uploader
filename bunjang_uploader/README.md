@@ -16,6 +16,17 @@ pip install selenium webdriver-manager
 python main.py
 ```
 
+## 🪟 Windows 실행 파일 다시 만들기
+
+기존 `bunjang_register.exe`에서 `No module named 'selenium.webdriver.chrome.webdriver'` 오류가 발생하면, 수정된 설정으로 실행 파일을 다시 빌드하세요. Windows에서 아래 명령을 `bunjang_uploader` 폴더에서 실행합니다.
+
+```bash
+pip install selenium pyinstaller
+pyinstaller --clean --noconfirm bunjang_register.spec
+```
+
+새 실행 파일은 `dist/bunjang_register.exe`에 생성됩니다.
+
 ## 📄 CSV 파일 형식
 
 | 컬럼 | 설명 | 예시 |

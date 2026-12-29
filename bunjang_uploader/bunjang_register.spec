@@ -1,12 +1,13 @@
 # -*- mode: python ; coding: utf-8 -*-
 
+import os
 
 a = Analysis(
-    ['D:\\2. Git\\usedsales_uploader\\bunjang_uploader\\bunjang_register.py'],
-    pathex=[],
+    [os.path.join(SPECPATH, 'bunjang_register.py')],
+    pathex=[SPECPATH],
     binaries=[],
     datas=[],
-    hiddenimports=[],
+    hiddenimports=['selenium.webdriver.chrome.webdriver'],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
